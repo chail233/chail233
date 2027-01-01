@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="492" height="296" viewBox="0 0 492 296" role="img">
-<title>Languages by code size</title><desc>TypeScript 1064397 bytes, JavaScript 1028413 bytes, HTML 888246 bytes, C# 861467 bytes, Go 705897 bytes, C++ 29522 bytes, Other 423603 bytes</desc>
+<title>Languages by code size</title><desc>TypeScript 1064397 bytes, JavaScript 1028413 bytes, C# 927558 bytes, HTML 888246 bytes, Go 705897 bytes, C++ 29522 bytes, Other 527886 bytes</desc>
 <style>text{font-family:Consolas,"Liberation Mono",monospace}</style>
 <rect x="1" y="1" width="490" height="294" rx="12" fill="#0f122b" stroke="#373954" stroke-width="2"/>
 <text x="26" y="41" font-size="25" fill="#f9f6ed" text-anchor="start" font-weight="700">Languages</text>
 <text x="466" y="40" font-size="17" fill="#acadc9" text-anchor="end" font-weight="400">by bytes</text>
-<rect x="26.00" y="61" width="93.64" height="12" fill="#89ecda"/>
+<rect x="26.00" y="61" width="90.55" height="12" fill="#89ecda"/>
 <rect x="27" y="92" width="11" height="11" fill="#89ecda"/>
 <text x="52" y="104" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">TypeScript</text>
-<text x="465" y="104" font-size="18" fill="#89ecda" text-anchor="end" font-weight="400">21.3%</text>
-<rect x="119.64" y="61" width="90.47" height="12" fill="#b7a7ff"/>
+<text x="465" y="104" font-size="18" fill="#89ecda" text-anchor="end" font-weight="400">20.6%</text>
+<rect x="116.55" y="61" width="87.49" height="12" fill="#b7a7ff"/>
 <rect x="27" y="118" width="11" height="11" fill="#b7a7ff"/>
 <text x="52" y="130" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">JavaScript</text>
-<text x="465" y="130" font-size="18" fill="#b7a7ff" text-anchor="end" font-weight="400">20.6%</text>
-<rect x="210.11" y="61" width="78.14" height="12" fill="#ffa78a"/>
+<text x="465" y="130" font-size="18" fill="#b7a7ff" text-anchor="end" font-weight="400">19.9%</text>
+<rect x="204.05" y="61" width="78.91" height="12" fill="#ffa78a"/>
 <rect x="27" y="144" width="11" height="11" fill="#ffa78a"/>
-<text x="52" y="156" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">HTML</text>
-<text x="465" y="156" font-size="18" fill="#ffa78a" text-anchor="end" font-weight="400">17.8%</text>
-<rect x="288.25" y="61" width="75.79" height="12" fill="#7fb9ff"/>
+<text x="52" y="156" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">C#</text>
+<text x="465" y="156" font-size="18" fill="#ffa78a" text-anchor="end" font-weight="400">17.9%</text>
+<rect x="282.96" y="61" width="75.57" height="12" fill="#7fb9ff"/>
 <rect x="27" y="170" width="11" height="11" fill="#7fb9ff"/>
-<text x="52" y="182" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">C#</text>
+<text x="52" y="182" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">HTML</text>
 <text x="465" y="182" font-size="18" fill="#7fb9ff" text-anchor="end" font-weight="400">17.2%</text>
-<rect x="364.04" y="61" width="62.10" height="12" fill="#f9d880"/>
+<rect x="358.52" y="61" width="60.05" height="12" fill="#f9d880"/>
 <rect x="27" y="196" width="11" height="11" fill="#f9d880"/>
 <text x="52" y="208" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">Go</text>
-<text x="465" y="208" font-size="18" fill="#f9d880" text-anchor="end" font-weight="400">14.1%</text>
-<rect x="426.14" y="61" width="2.60" height="12" fill="#ef9ccd"/>
+<text x="465" y="208" font-size="18" fill="#f9d880" text-anchor="end" font-weight="400">13.6%</text>
+<rect x="418.58" y="61" width="2.51" height="12" fill="#ef9ccd"/>
 <rect x="27" y="222" width="11" height="11" fill="#ef9ccd"/>
 <text x="52" y="234" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">C++</text>
 <text x="465" y="234" font-size="18" fill="#ef9ccd" text-anchor="end" font-weight="400">0.6%</text>
-<rect x="428.73" y="61" width="37.27" height="12" fill="#777b9e"/>
+<rect x="421.09" y="61" width="44.91" height="12" fill="#777b9e"/>
 <rect x="27" y="248" width="11" height="11" fill="#777b9e"/>
 <text x="52" y="260" font-size="19" fill="#e2e2f3" text-anchor="start" font-weight="400">Other</text>
-<text x="465" y="260" font-size="18" fill="#777b9e" text-anchor="end" font-weight="400">8.5%</text></svg>
+<text x="465" y="260" font-size="18" fill="#777b9e" text-anchor="end" font-weight="400">10.2%</text></svg>
